@@ -1,0 +1,13 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "hukum-id-pro",
+  "version": "0.1.0",
+  "description": "Super-powered Indonesian & international law assistant. Auto-routes to 6 specialist personas: Advokat, Paralegal, Profesor Hukum, Notaris, Compliance Officer, Hakim Ad Hoc.",
+  "author": {
+    "name": "dimassrimerdeka-boop",
+    "email": "dimassrimerdeka@gmail.com"
+  },
+  "skills": [
+    "./"
+  ]
+}
